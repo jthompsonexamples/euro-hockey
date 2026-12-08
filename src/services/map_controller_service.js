@@ -207,7 +207,7 @@ export class MapController {
 function createPopupHtml(league, team) {
   const logo = team.logo ?? resolveTeamLogo({}, team);
   const image = logo.logoUrl
-    ? `<img class="popup-team-logo" src="${escapeHtml(logo.logoUrl)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`
+    ? `<img class="team-logo popup-team-logo" src="${escapeHtml(logo.logoUrl)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`
     : '';
   const crest = buildFallbackCrestSvg(logo);
   const website = safeExternalUrl(league.website);
