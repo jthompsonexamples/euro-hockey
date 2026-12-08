@@ -1,0 +1,213 @@
+/**
+ * Map sizing, hockey markers, popups, and Leaflet control theming.
+ */
+
+.map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(18rem, 3fr);
+  align-items: stretch;
+  gap: var(--space-4);
+}
+
+.map-panel,
+.control-panel {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.map-panel {
+  display: flex;
+  min-height: 70vh;
+  flex-direction: column;
+}
+
+.map-canvas {
+  z-index: 0;
+  flex: 1;
+  min-height: 34rem;
+  background: #dce5e5;
+}
+
+.map-caption {
+  margin: 0;
+  padding: var(--space-2) var(--space-4);
+  color: var(--color-ink-soft);
+  font-size: 0.74rem;
+}
+
+.leaflet-container {
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+.leaflet-control-attribution,
+.leaflet-control-scale-line {
+  border-color: var(--color-border);
+  background: rgb(242 245 244 / 92%);
+  color: var(--color-ink-soft);
+  font-size: 0.65rem;
+}
+
+.leaflet-control-attribution a {
+  color: var(--color-accent-dark);
+}
+
+.leaflet-bar a,
+.leaflet-bar a:hover {
+  border-color: var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+.leaflet-bar a:focus-visible {
+  outline-offset: -2px;
+}
+
+.team-marker {
+  border: 0;
+  background: transparent;
+}
+
+.team-marker-ring {
+  position: relative;
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 3px solid var(--league-color, var(--color-accent));
+  border-radius: 50%;
+  background: #e8eeee;
+  box-shadow: 0 2px 7px rgb(48 67 72 / 28%);
+  transform-origin: center;
+  transition: transform 160ms ease;
+}
+
+.team-marker-art {
+  position: relative;
+  display: grid;
+  width: 30px;
+  height: 34px;
+  place-items: center;
+  overflow: hidden;
+}
+
+.team-crest {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.team-logo {
+  position: absolute;
+  inset: 2px;
+  width: calc(100% - 4px);
+  height: calc(100% - 4px);
+  object-fit: contain;
+  border-radius: 50%;
+  background: rgb(233 238 238 / 94%);
+}
+
+.leaflet-container .leaflet-marker-pane img.team-logo {
+  width: calc(100% - 4px);
+  height: calc(100% - 4px);
+  max-width: calc(100% - 4px) !important;
+  max-height: calc(100% - 4px) !important;
+  object-fit: contain;
+}
+
+#map[data-marker-scale="sm"] .team-marker-ring {
+  transform: scale(.55);
+}
+
+#map[data-marker-scale="md"] .team-marker-ring {
+  transform: scale(.78);
+}
+
+#map[data-marker-scale="lg"] .team-marker-ring {
+  transform: none;
+}
+
+#map[data-marker-scale="sm"] .leaflet-marker-pane .team-marker,
+#map[data-marker-scale="md"] .leaflet-marker-pane .team-marker {
+  pointer-events: none;
+}
+
+#map[data-marker-scale="sm"] .leaflet-marker-pane .team-marker-ring,
+#map[data-marker-scale="md"] .leaflet-marker-pane .team-marker-ring {
+  pointer-events: auto;
+}
+
+.team-popup {
+  display: flex;
+  min-width: 15rem;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.team-popup__crest {
+  position: relative;
+  flex: 0 0 2.25rem;
+  width: 2.25rem;
+  height: 2.65rem;
+}
+
+.team-popup__crest .team-logo {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.team-popup h3 {
+  margin: 0 0 var(--space-1);
+  color: var(--color-ink);
+  font-size: 0.95rem;
+}
+
+.team-popup p {
+  margin: 0 0 0.15rem;
+  color: var(--color-ink-soft);
+  font-size: 0.76rem;
+}
+
+.team-popup a {
+  display: inline-block;
+  margin-top: var(--space-1);
+  font-size: 0.76rem;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-marker-ring {
+    transition: none;
+  }
+}
+
+@media (max-width: 959px) {
+  .map-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .map-panel {
+    min-height: auto;
+  }
+
+  .map-canvas {
+    flex: none;
+    min-height: 48vh;
+  }
+}
+
+@media (max-width: 520px) {
+  .map-canvas {
+    min-height: 44vh;
+  }
+}

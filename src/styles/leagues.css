@@ -1,0 +1,150 @@
+/**
+ * League-card layout, responsive grids, and team-list affordances.
+ */
+
+.league-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.league-card {
+  display: grid;
+  grid-template-columns: 0.38rem minmax(0, 1fr);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.league-card.is-hidden {
+  opacity: 0.62;
+}
+
+.league-card__colorbar {
+  background: var(--league-color);
+}
+
+.league-card__content {
+  min-width: 0;
+  padding: var(--space-5);
+}
+
+.league-card__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: var(--space-3);
+}
+
+.league-card h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.league-card .eyebrow {
+  margin-bottom: var(--space-1);
+  font-size: 0.65rem;
+}
+
+.team-count {
+  flex: 0 0 auto;
+  padding: 0.22rem 0.55rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-muted);
+  color: var(--color-ink);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.league-card__scope,
+.geographic-extent {
+  margin: var(--space-3) 0 0;
+  color: var(--color-ink-soft);
+  font-size: 0.8rem;
+}
+
+.league-card__actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.league-card__actions a,
+.league-card__actions .muted-copy {
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+
+.geographic-extent {
+  margin-top: var(--space-3);
+  font-size: 0.74rem;
+}
+
+.team-list {
+  margin-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.team-list summary {
+  padding-top: var(--space-3);
+  color: var(--color-ink);
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.team-list ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--space-3);
+  padding: 0;
+  margin: var(--space-2) 0 0;
+  list-style: none;
+}
+
+.team-list li {
+  min-width: 0;
+}
+
+.team-focus-button {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 0.32rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-accent-dark);
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.75rem;
+}
+
+.team-focus-button:hover {
+  color: var(--color-ink);
+  text-decoration: underline;
+}
+
+@media (max-width: 760px) {
+  .league-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 430px) {
+  .league-card__content {
+    padding: var(--space-4);
+  }
+
+  .team-list ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
