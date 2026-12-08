@@ -1,0 +1,523 @@
+{
+  "_meta": {
+    "description": "Official team logo manifest for European Hockey Leagues (Stage 1: hockey_data_sweden.csv)",
+    "strategy": "Official Wikimedia/club logo URLs with curated monograms and muted crest colors for deterministic SVG fallback when offline or unavailable."
+  },
+  "teams": {
+    "Brynäs IF": {
+      "monogram": "BIF",
+      "crestColor": "#5E5A4B",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/cb/Bryn%C3%A4s_IF_logo.svg"
+    },
+    "Djurgårdens IF": {
+      "monogram": "DIF",
+      "crestColor": "#4B6580",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Djurgardens_IF_logo.svg"
+    },
+    "Färjestad BK": {
+      "monogram": "FBK",
+      "crestColor": "#4C6E60",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/F%C3%A4rjestads_BK_Logo.svg"
+    },
+    "Frölunda HC": {
+      "monogram": "FHC",
+      "crestColor": "#7B5256",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Fr%C3%B6lunda_HC_logo.svg"
+    },
+    "HV71": {
+      "monogram": "HV71",
+      "crestColor": "#49637D",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/b/bc/HV71_Logo.svg"
+    },
+    "IF Björklöven": {
+      "monogram": "IFB",
+      "crestColor": "#4D6D5E",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/2/2c/IF_Bjorkloven_logo.svg"
+    },
+    "Linköping HC": {
+      "monogram": "LHC",
+      "crestColor": "#4E6884",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/6/6c/Link%C3%B6pings_HC_Logo.svg"
+    },
+    "Luleå HF": {
+      "monogram": "LHF",
+      "crestColor": "#635C54",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Lulea_Hockey_logo.svg"
+    },
+    "Malmö Redhawks": {
+      "monogram": "MIF",
+      "crestColor": "#7A5255",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/cf/Malm%C3%B6_Redhawks_Logo.svg"
+    },
+    "Örebro HK": {
+      "monogram": "ÖHK",
+      "crestColor": "#795458",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/c/c9/Orebro_HK_logo.svg"
+    },
+    "Rögle BK": {
+      "monogram": "RBK",
+      "crestColor": "#4D6E5F",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/e/e0/Rogle_BK_logo.svg"
+    },
+    "Skellefteå AIK": {
+      "monogram": "SAIK",
+      "crestColor": "#5C5B53",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/de/f/f2/Logo_Skellefte%C3%A5_AIK.svg"
+    },
+    "Timrå IK": {
+      "monogram": "TIK",
+      "crestColor": "#765459",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/d/d9/Timra_IK_logo.svg"
+    },
+    "Växjö Lakers": {
+      "monogram": "VLH",
+      "crestColor": "#4C647E",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/0/0c/V%C3%A4xj%C3%B6_Lakers_logo.svg"
+    },
+    "AIK": {
+      "monogram": "AIK",
+      "crestColor": "#545B63",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_AIK_2023.svg"
+    },
+    "Almtuna IS": {
+      "monogram": "AIS",
+      "crestColor": "#765458",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Almtuna_IS_Logo.svg"
+    },
+    "BIK Karlskoga": {
+      "monogram": "BIK",
+      "crestColor": "#4E6680",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BIK_Karlskoga_logo.svg"
+    },
+    "IK Oskarshamn": {
+      "monogram": "IKO",
+      "crestColor": "#4D6881",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IK_Oskarshamn_logo.svg"
+    },
+    "Kalmar HC": {
+      "monogram": "KHC",
+      "crestColor": "#78575B",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalmar_Hockey.png"
+    },
+    "Leksands IF": {
+      "monogram": "LIF",
+      "crestColor": "#4B6682",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leksands_IF_logo.svg"
+    },
+    "MoDo Hockey": {
+      "monogram": "MODO",
+      "crestColor": "#785558",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Modo_Hockey_Logo.svg"
+    },
+    "Mora IK": {
+      "monogram": "MIK",
+      "crestColor": "#795458",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mora_IK_logo.svg"
+    },
+    "Nybro Vikings IF": {
+      "monogram": "NVIF",
+      "crestColor": "#77565B",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nybro_Vikings_logo.svg"
+    },
+    "Östersunds IK": {
+      "monogram": "ÖIK",
+      "crestColor": "#4D6E61",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ostersunds_IK_logo.svg"
+    },
+    "Södertälje SK": {
+      "monogram": "SSK",
+      "crestColor": "#4E6882",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6dert%C3%A4lje_SK_Logo.svg"
+    },
+    "Västerås IK": {
+      "monogram": "VIK",
+      "crestColor": "#5E5B4E",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vasteras_IK_HK_logo_(black).svg"
+    },
+    "Vimmerby HC": {
+      "monogram": "VHC",
+      "crestColor": "#57626D",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vimmerby_HC_logo.png"
+    },
+    "Visby/Roma": {
+      "monogram": "VRH",
+      "crestColor": "#4F6A7E",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Visby_Roma_HK_logo.png"
+    },
+    "Asplöven HF": {
+      "monogram": "AHF",
+      "crestColor": "#4E6A7D",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Aspl%C3%B6ven_HC_Logo.svg"
+    },
+    "Bodens HF": {
+      "monogram": "BHF",
+      "crestColor": "#765558",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Boden_Hockey_logo.svg"
+    },
+    "Borås HC": {
+      "monogram": "BHC",
+      "crestColor": "#4F6980",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Boras_Hockey_logo.svg"
+    },
+    "Borlänge HF": {
+      "monogram": "BLH",
+      "crestColor": "#4E677D",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Borlange_HF_logo.svg"
+    },
+    "Boro/Vetlanda HC": {
+      "monogram": "BVH",
+      "crestColor": "#56687A",
+      "logoUrl": null
+    },
+    "Enköpings SK": {
+      "monogram": "ESK",
+      "crestColor": "#4E6D61",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Enkopings_SK_logo.svg"
+    },
+    "Grästorps IK": {
+      "monogram": "GIK",
+      "crestColor": "#5A6572",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Grastorps_IK_logo.gif"
+    },
+    "Grums IK": {
+      "monogram": "GRK",
+      "crestColor": "#536779",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grums_vapen.svg"
+    },
+    "Halmstad Hammers HC": {
+      "monogram": "HHH",
+      "crestColor": "#4E6680",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/6/66/HalmstadHFLogo.png"
+    },
+    "HC Dalen": {
+      "monogram": "HCD",
+      "crestColor": "#5B6474",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/HC_Dalen_logo.svg"
+    },
+    "HC Vita Hästen": {
+      "monogram": "VH",
+      "crestColor": "#5B6470",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HC_Vita_H%C3%A4sten_logo.svg"
+    },
+    "Huddinge IK": {
+      "monogram": "HIK",
+      "crestColor": "#75565B",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Huddinge_IK_Logo.svg"
+    },
+    "Hudiksvalls HC": {
+      "monogram": "HHC",
+      "crestColor": "#4E6B63",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hudiksvalls_HC_logo.svg"
+    },
+    "IF Sundsvall Hockey": {
+      "monogram": "SH",
+      "crestColor": "#4D6982",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/IF_Sundsvall_Hockey_logo.svg"
+    },
+    "IF Troja-Ljungby": {
+      "monogram": "ITL",
+      "crestColor": "#765458",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IF_Troja_Ljungby_Logo.svg"
+    },
+    "Järfälla HC": {
+      "monogram": "JHC",
+      "crestColor": "#54697B",
+      "logoUrl": null
+    },
+    "Kalix HC": {
+      "monogram": "KHC",
+      "crestColor": "#596472",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kalix_UHC_logo.png"
+    },
+    "Karlskrona HK": {
+      "monogram": "KHK",
+      "crestColor": "#725B53",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karlskrona_HK_Logo.svg"
+    },
+    "Kiruna IF": {
+      "monogram": "KIF",
+      "crestColor": "#4E6881",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiruna_IF_logo.svg"
+    },
+    "Kungälvs IK": {
+      "monogram": "KIK",
+      "crestColor": "#74575C",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kungalvs_IK_logo.svg"
+    },
+    "Lindlövens IF": {
+      "monogram": "LIF",
+      "crestColor": "#4F6A62",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Lindlovens_IF.png"
+    },
+    "Mariestad BoIS": {
+      "monogram": "BOIS",
+      "crestColor": "#73585D",
+      "logoUrl": "https://de.wikipedia.org/wiki/Special:FilePath/Mariestad_BoIS_HC_Logo.png"
+    },
+    "Mjölby HC": {
+      "monogram": "MHC",
+      "crestColor": "#53677C",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Mjolby_HC_logo.svg"
+    },
+    "Mörrums GoIS IK": {
+      "monogram": "MGIK",
+      "crestColor": "#635E54",
+      "logoUrl": null
+    },
+    "Norrtälje IK": {
+      "monogram": "NIK",
+      "crestColor": "#53697B",
+      "logoUrl": null
+    },
+    "Nyköpings SK": {
+      "monogram": "NSK",
+      "crestColor": "#5C6573",
+      "logoUrl": null
+    },
+    "Örnsköldsvik HF": {
+      "monogram": "ÖHF",
+      "crestColor": "#4E697F",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/%C3%96rnsk%C3%B6ldsvik_Hockey_logo.svg"
+    },
+    "Piteå HC": {
+      "monogram": "PHC",
+      "crestColor": "#76575C",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Pitea_HC_logo.svg"
+    },
+    "Sollentuna HC": {
+      "monogram": "SHC",
+      "crestColor": "#566779",
+      "logoUrl": null
+    },
+    "Strömsbro IF": {
+      "monogram": "SIF",
+      "crestColor": "#596472",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Str%C3%B6msbro_IF.png"
+    },
+    "Surahammars IF": {
+      "monogram": "SUIF",
+      "crestColor": "#4F6A7E",
+      "logoUrl": null
+    },
+    "Tingsryds AIF": {
+      "monogram": "TAIF",
+      "crestColor": "#4C6D5F",
+      "logoUrl": null
+    },
+    "Tranås AIF": {
+      "monogram": "TRIF",
+      "crestColor": "#56687A",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tranas_AIF_logo.svg"
+    },
+    "Tyresö/Hanviken": {
+      "monogram": "TH",
+      "crestColor": "#75585C",
+      "logoUrl": null
+    },
+    "Tyringe SoSS": {
+      "monogram": "TSOS",
+      "crestColor": "#4F677F",
+      "logoUrl": null
+    },
+    "Vallentuna Hockey": {
+      "monogram": "VH",
+      "crestColor": "#5A6574",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Vallentuna_Hockey_logo.svg"
+    },
+    "Väsby IK": {
+      "monogram": "VIK",
+      "crestColor": "#4E6D61",
+      "logoUrl": null
+    },
+    "Västerviks IK": {
+      "monogram": "VÄIK",
+      "crestColor": "#76555A",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Vasterviks_IK_logo.svg"
+    },
+    "Wings HC Arlanda": {
+      "monogram": "WHC",
+      "crestColor": "#52697F",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wings_HC_Arlanda_logo.svg"
+    },
+    "EHC Biel-Bienne": {
+      "monogram": "EHCB",
+      "crestColor": "#7B5357",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo_EHC_Biel_2017_mit_Zusatz.jpg"
+    },
+    "EHC Kloten": {
+      "monogram": "EHCK",
+      "crestColor": "#4E6781",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HC_Kloten_Logo.svg"
+    },
+    "EV Zug": {
+      "monogram": "EVZ",
+      "crestColor": "#4B6680",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/EV_Zug_logo.svg"
+    },
+    "Genève-Servette HC": {
+      "monogram": "GSHC",
+      "crestColor": "#785358",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ReproGeneveServetteHC.svg"
+    },
+    "HC Ajoie": {
+      "monogram": "HCA",
+      "crestColor": "#5E5B4F",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HC_Ajoie.svg"
+    },
+    "HC Ambrì-Piotta": {
+      "monogram": "HCAP",
+      "crestColor": "#4D6680",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HC_Ambr%C3%AC-Piotta_svg_logo.svg"
+    },
+    "HC Davos": {
+      "monogram": "HCD",
+      "crestColor": "#4E6882",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/HC_Davos_logo.svg"
+    },
+    "HC Fribourg-Gottéron": {
+      "monogram": "HCFG",
+      "crestColor": "#57626E",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Fribourg-Gott%C3%A9ron.svg"
+    },
+    "HC Lugano": {
+      "monogram": "HCL",
+      "crestColor": "#525A62",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HCL_Black_Logo_No_BG.png"
+    },
+    "Lausanne HC": {
+      "monogram": "LHC",
+      "crestColor": "#795458",
+      "logoUrl": "https://de.wikipedia.org/wiki/Special:FilePath/Logo_Lausanne_HC.svg"
+    },
+    "SC Bern": {
+      "monogram": "SCB",
+      "crestColor": "#745759",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/SC_Bern_logo.svg"
+    },
+    "SC Rapperswil-Jona Lakers": {
+      "monogram": "SCRJ",
+      "crestColor": "#4E6881",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_SC_Rapperswil-Jona_Lakers.svg"
+    },
+    "SCL Tigers": {
+      "monogram": "SCL",
+      "crestColor": "#775557",
+      "logoUrl": "https://de.wikipedia.org/wiki/Special:FilePath/Logo_SCL_Tigers.svg"
+    },
+    "ZSC Lions": {
+      "monogram": "ZSC",
+      "crestColor": "#4C6580",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/ZSC_Lions_logo.svg"
+    },
+    "EHC Arosa": {
+      "monogram": "EHCA",
+      "crestColor": "#4F6980",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/EHC_Arosa_logo.png"
+    },
+    "EHC Basel": {
+      "monogram": "EHCB",
+      "crestColor": "#565E69",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/EHC_Basel_Logo.svg"
+    },
+    "EHC Chur": {
+      "monogram": "EHCC",
+      "crestColor": "#5A6470",
+      "logoUrl": "https://de.wikipedia.org/wiki/Special:FilePath/Logo_EHC_Chur.svg"
+    },
+    "EHC Olten": {
+      "monogram": "EHCO",
+      "crestColor": "#4E6E61",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/EHCO_Logo_Primary_RGB.svg"
+    },
+    "EHC Visp": {
+      "monogram": "EHCV",
+      "crestColor": "#76575C",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LogoEHCVisp.jpg"
+    },
+    "GCK Lions": {
+      "monogram": "GCK",
+      "crestColor": "#4E6781",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_GCK_Lions.svg"
+    },
+    "GDT Bellinzona Snakes": {
+      "monogram": "GDT",
+      "crestColor": "#75595E",
+      "logoUrl": null
+    },
+    "HC La Chaux-de-Fonds": {
+      "monogram": "HCC",
+      "crestColor": "#5B6470",
+      "logoUrl": "https://de.wikipedia.org/wiki/Special:FilePath/Logo_HC_La_Chaux-de-Fonds.svg"
+    },
+    "HC Sierre": {
+      "monogram": "HCS",
+      "crestColor": "#785558",
+      "logoUrl": "https://de.wikipedia.org/wiki/Special:FilePath/Logo_HC_Sierre.svg"
+    },
+    "HC Thurgau": {
+      "monogram": "HCT",
+      "crestColor": "#4E6E60",
+      "logoUrl": "https://de.wikipedia.org/wiki/Special:FilePath/Logo_HC_Thurgau.svg"
+    },
+    "EHC Bülach": {
+      "monogram": "EHCB",
+      "crestColor": "#53687B",
+      "logoUrl": null
+    },
+    "EHC Dübendorf": {
+      "monogram": "EHCD",
+      "crestColor": "#4E6780",
+      "logoUrl": "https://de.wikipedia.org/wiki/Special:FilePath/EHC_D%C3%BCbendorf_logo.svg"
+    },
+    "EHC Frauenfeld": {
+      "monogram": "EHCF",
+      "crestColor": "#75585D",
+      "logoUrl": null
+    },
+    "EHC Seewen": {
+      "monogram": "EHCS",
+      "crestColor": "#596472",
+      "logoUrl": null
+    },
+    "EHC Thun": {
+      "monogram": "EHCT",
+      "crestColor": "#55687A",
+      "logoUrl": null
+    },
+    "EHC Wetzikon": {
+      "monogram": "EHCW",
+      "crestColor": "#5A6574",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/EHCW-Logo.jpg"
+    },
+    "EHC Winterthur": {
+      "monogram": "EHCW",
+      "crestColor": "#76565A",
+      "logoUrl": "https://en.wikipedia.org/wiki/Special:FilePath/EHC_Winterthur_logo.png"
+    },
+    "HC Franches-Montagnes": {
+      "monogram": "HCFM",
+      "crestColor": "#54697B",
+      "logoUrl": null
+    },
+    "Hockey Huttwil": {
+      "monogram": "HH",
+      "crestColor": "#5B6472",
+      "logoUrl": null
+    },
+    "Pikes EHC Oberthurgau": {
+      "monogram": "PIKE",
+      "crestColor": "#4F6B62",
+      "logoUrl": null
+    },
+    "SC Langenthal": {
+      "monogram": "SCL",
+      "crestColor": "#5D5B52",
+      "logoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_SC_Langenthal.png"
+    },
+    "SC Lyss": {
+      "monogram": "SCLY",
+      "crestColor": "#4E6881",
+      "logoUrl": "https://de.wikipedia.org/wiki/Special:FilePath/Logo_SC_Lyss.svg"
+    }
+  }
+}
