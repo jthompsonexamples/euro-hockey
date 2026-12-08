@@ -82,6 +82,8 @@
   border-radius: 50%;
   background: #e8eeee;
   box-shadow: 0 2px 7px rgb(48 67 72 / 28%);
+  transform-origin: center;
+  transition: transform 160ms ease;
 }
 
 .team-marker-art {
@@ -90,6 +92,7 @@
   width: 30px;
   height: 34px;
   place-items: center;
+  overflow: hidden;
 }
 
 .team-crest {
@@ -106,6 +109,36 @@
   object-fit: contain;
   border-radius: 50%;
   background: rgb(233 238 238 / 94%);
+}
+
+.leaflet-container .leaflet-marker-pane img.team-logo {
+  width: calc(100% - 4px);
+  height: calc(100% - 4px);
+  max-width: calc(100% - 4px) !important;
+  max-height: calc(100% - 4px) !important;
+  object-fit: contain;
+}
+
+#map[data-marker-scale="sm"] .team-marker-ring {
+  transform: scale(.55);
+}
+
+#map[data-marker-scale="md"] .team-marker-ring {
+  transform: scale(.78);
+}
+
+#map[data-marker-scale="lg"] .team-marker-ring {
+  transform: none;
+}
+
+#map[data-marker-scale="sm"] .leaflet-marker-pane .team-marker,
+#map[data-marker-scale="md"] .leaflet-marker-pane .team-marker {
+  pointer-events: none;
+}
+
+#map[data-marker-scale="sm"] .leaflet-marker-pane .team-marker-ring,
+#map[data-marker-scale="md"] .leaflet-marker-pane .team-marker-ring {
+  pointer-events: auto;
 }
 
 .team-popup {
@@ -150,6 +183,12 @@
 .leaflet-popup-tip {
   background: var(--color-surface);
   color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-marker-ring {
+    transition: none;
+  }
 }
 
 @media (max-width: 959px) {

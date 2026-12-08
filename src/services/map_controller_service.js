@@ -9,6 +9,26 @@ import { buildFallbackCrestSvg, resolveTeamLogo } from './logo_service.js';
 import { createTileLayer } from './tile_provider_service.js';
 
 /**
+ * Zoom thresholds used to keep country-scale team markers compact.
+ * @type {{smallMaxZoom: number, mediumMaxZoom: number}}
+ */
+export const MARKER_SCALE_BREAKPOINTS = Object.freeze({
+  smallMaxZoom: 5,
+  mediumMaxZoom: 7,
+});
+
+/**
+ * Return the marker scale category for a map zoom level.
+ * @param {number} zoom Current Leaflet zoom level.
+ * @returns {'sm'|'md'|'lg'} Scale category.
+ */
+export function markerScaleForZoom(zoom) {
+  if (zoom <= MARKER_SCALE_BREAKPOINTS.smallMaxZoom) return 'sm';
+  if (zoom <= MARKER_SCALE_BREAKPOINTS.mediumMaxZoom) return 'md';
+  return 'lg';
+}
+
+/**
  * Encapsulate map initialization and interactive league-layer management.
  */
 export class MapController {
@@ -35,10 +55,21 @@ export class MapController {
    */
   init({ center, zoom }) {
     const { L } = this;
-    this.map = L.map(this.container, { zoomControl: false });
+    this.map = L.map(this.container, { zoomControl: false, scrollWheelZoom: false });
     L.control.zoom({ position: 'topright' }).addTo(this.map);
     L.control.scale({ imperial: false, position: 'bottomleft' }).addTo(this.map);
     this.map.setView(center, zoom);
+    this.map.on('zoomend', () => {
+      this.container.dataset.markerScale = markerScaleForZoom(this.map.getZoom());
+    });
+    this.container.dataset.markerScale = markerScaleForZoom(this.map.getZoom());
+
+    const enableScrollZoom = () => this.map.scrollWheelZoom.enable();
+    const disableScrollZoom = () => this.map.scrollWheelZoom.disable();
+    this.container.addEventListener('click', enableScrollZoom, true);
+    this.container.addEventListener('focus', enableScrollZoom);
+    this.container.addEventListener('blur', disableScrollZoom);
+    this.container.addEventListener('mouseleave', disableScrollZoom);
     return this.map;
   }
 
