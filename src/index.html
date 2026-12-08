@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e9eeee">
+    <title>European Hockey Leagues</title>
+    <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+    <link rel="stylesheet" href="styles/tokens.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/map.css">
+    <link rel="stylesheet" href="styles/leagues.css">
+    <link rel="stylesheet" href="styles/controls.css">
+    <script src="vendor/leaflet/leaflet.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="European Hockey Leagues home">
+        <span class="brand__mark" aria-hidden="true">EH</span>
+        <span class="brand__text">European Hockey <span>Leagues</span></span>
+      </a>
+      <p class="site-header__note">A map of Swedish and Swiss league hockey</p>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">The rink, at a glance</p>
+          <h1 id="page-title">European Hockey Leagues</h1>
+          <p class="intro__copy">Explore the teams, arenas, and geography behind six leagues in Sweden and Switzerland.</p>
+        </div>
+        <p id="app-status" class="status-message" role="status" aria-live="polite">Loading teams and leagues…</p>
+      </section>
+
+      <section class="map-layout" aria-label="Interactive league map and controls">
+        <div id="map-panel" class="map-panel">
+          <div id="map" class="map-canvas" role="region" aria-label="Map showing hockey teams and arenas"></div>
+          <p class="map-caption">Select a team marker for arena details. Map tiles are provided by the selected provider.</p>
+        </div>
+
+        <aside class="control-panel" aria-label="Map controls">
+          <section class="control-section" aria-labelledby="tile-heading">
+            <h2 id="tile-heading">Map style</h2>
+            <fieldset class="tile-picker">
+              <legend class="visually-hidden">Choose map tiles</legend>
+              <div id="tile-providers" class="choice-list"></div>
+            </fieldset>
+          </section>
+
+          <section class="control-section league-control-section" aria-labelledby="league-control-heading">
+            <div class="control-heading">
+              <h2 id="league-control-heading">Leagues</h2>
+              <span class="control-hint">Show or hide teams</span>
+            </div>
+            <div class="bulk-actions">
+              <button id="show-all" class="button button--quiet" type="button">Show all</button>
+              <button id="hide-all" class="button button--quiet" type="button">Hide all</button>
+              <button id="fit-visible" class="button button--primary" type="button">Fit to visible</button>
+            </div>
+            <div id="league-groups" class="league-groups"></div>
+          </section>
+        </aside>
+      </section>
+
+      <section class="leagues-section" aria-labelledby="leagues-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Where they play</p>
+            <h2 id="leagues-heading">The Leagues</h2>
+          </div>
+          <p>League footprints, official links, and every team in this stage’s data set.</p>
+        </div>
+        <div id="league-cards" class="league-cards"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Team and arena details are based on the project’s Swedish and Swiss league data. Logo images are loaded from the manifest’s external sources; fallback crests are used when unavailable.</p>
+      <p class="attribution-links">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>. Additional map tiles by <a href="https://stadiamaps.com/" target="_blank" rel="noopener noreferrer">Stadia Maps</a>, <a href="https://stamen.com/" target="_blank" rel="noopener noreferrer">Stamen Design</a>, and <a href="https://opentopomap.org/" target="_blank" rel="noopener noreferrer">OpenTopoMap</a>.</p>
+    </footer>
+  </body>
+</html>
